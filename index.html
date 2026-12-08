@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimsha Kanwal – Portfolio</title>
+<meta name="description" content="Portfolio of Rimsha Kanwal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#eef2f6; --surface:#ffffff; --ink:#14213d; --muted:#55627a; --line:#cfd8e3; --accent:#2f5bff;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Source Serif 4",Georgia,serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0e1626;--surface:#16233a;--ink:#e8eefb;--muted:#9fb0cc;--line:#26364f;--accent:#7a9bff}
+}
+:root[data-theme="dark"]{--bg:#0e1626;--surface:#16233a;--ink:#e8eefb;--muted:#9fb0cc;--line:#26364f;--accent:#7a9bff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.1rem/1.65 var(--body)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 1.5rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;font-family:var(--display)}
+header.top nav a{margin-left:1.25rem;text-decoration:none;color:var(--ink);font-weight:600}
+header.top nav a:hover{color:var(--accent)}
+#theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.3rem .8rem;margin-left:1.25rem;font:600 .9rem var(--display);cursor:pointer}
+.hero{padding:5rem 0 4rem}
+.hero h1{font:800 clamp(2.8rem,9vw,6rem)/.95 var(--display);letter-spacing:-.03em;margin:0 0 1.5rem}
+.hero p{max-width:34em;color:var(--muted);margin:0 0 2rem}
+.btn{display:inline-block;font:600 1rem var(--display);text-decoration:none;padding:.75rem 1.4rem;border-radius:6px;margin-right:.6rem}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font:800 1.8rem var(--display);margin:0 0 1.5rem;letter-spacing:-.01em}
+.skills{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;list-style:none;margin:0}
+.skills li{border:1px solid var(--line);background:var(--surface);padding:.35rem .9rem;border-radius:999px;font:600 .95rem var(--display)}
+.projects{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.4rem}
+.project h3{font:600 1.2rem var(--display);margin:0 0 .5rem}
+.project p{margin:0 0 .9rem;color:var(--muted);font-size:1rem}
+.project a{font:600 .95rem var(--display)}
+.contact a{font:600 1.3rem var(--display)}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong>Rimsha Kanwal</strong>
+    <nav>
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Switch light or dark theme">Theme</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Hi, I’m Rimsha Kanwal. I build things for the web.</h1>
+      <p>I work with Python and like turning ideas into working projects. Take a look at my work below.</p>
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="https://github.com/rimshakanwal-1024">GitHub profile</a>
+    </div>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>Hello, I’m Rimsha Kanwal. I enjoy programming and learning new things every day. My main skill is Python.</p>
+      <ul class="skills">
+        <li>Python</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Project one</h3>
+          <p>One line on what it does and which tools you used.</p>
+          <a href="https://github.com/rimshakanwal-1024/project-one">View on GitHub</a>
+        </article>
+        <article class="project">
+          <h3>Project two</h3>
+          <p>One line on what it does and which tools you used.</p>
+          <a href="https://github.com/rimshakanwal-1024/project-two">View on GitHub</a>
+        </article>
+        <article class="project">
+          <h3>Project three</h3>
+          <p>One line on what it does and which tools you used.</p>
+          <a href="https://github.com/rimshakanwal-1024/project-three">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Want to work together? Send me an email.</p>
+      <a href="mailto:rimshakanwal1024@gmail.com">rimshakanwal1024@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Rimsha Kanwal</footer>
+</div>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  btn.addEventListener('click',function(){
+    var dark = root.dataset.theme ? root.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+  });
+})();
+</script>
+</body>
+</html>
