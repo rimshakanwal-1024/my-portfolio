@@ -26,7 +26,8 @@ header.top{display:flex;justify-content:space-between;align-items:center;padding
 header.top nav a{margin-left:1.25rem;text-decoration:none;color:var(--ink);font-weight:600}
 header.top nav a:hover{color:var(--accent)}
 #theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.3rem .8rem;margin-left:1.25rem;font:600 .9rem var(--display);cursor:pointer}
-.hero{padding:5rem 0 4rem}
+.hero{padding:4rem 0 4rem}
+.avatar{width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid var(--surface);box-shadow:0 0 0 2px var(--accent);margin-bottom:1.5rem;display:block}
 .hero h1{font:800 clamp(2.8rem,9vw,6rem)/.95 var(--display);letter-spacing:-.03em;margin:0 0 1.5rem}
 .hero p{max-width:34em;color:var(--muted);margin:0 0 2rem}
 .btn{display:inline-block;font:600 1rem var(--display);text-decoration:none;padding:.75rem 1.4rem;border-radius:6px;margin-right:.6rem}
@@ -58,6 +59,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem;border-top:1px so
 
   <main>
     <div class="hero">
+      <img class="avatar" src="profile.jpg" alt="Rimsha Kanwal" onerror="this.style.display='none'">
       <h1>Hi, I’m Rimsha Kanwal. I build things for the web.</h1>
       <p>I work with Python and like turning ideas into working projects. Take a look at my work below.</p>
       <a class="btn primary" href="#projects">See my projects</a>
